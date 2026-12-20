@@ -6,23 +6,44 @@
 
 Your journey to programming mastery.
 
-Proglynt is a responsive programming learning and placement preparation platform built with React. It brings tutorials, coding exercises, quizzes, interview preparation and personal learning progress together in one place.
+Proglynt is an interactive programming learning, quiz and coding practice platform built with React. It helps learners understand programming concepts through structured tutorials, practice coding exercises, test their knowledge with quizzes and track their improvement over time. Additional resources include computer science fundamentals, interview preparation and aptitude practice.
 
 ## Live Demo
 
 [Visit Proglynt](https://manogyna-8.github.io/proglynt/)
 
+## Learning content
+
+| Resource | Count |
+| --- | ---: |
+| Subjects | 26 |
+| Quiz questions | 684 |
+| Programming lessons | 247 |
+| Coding exercises | 247 |
+| Interview prompts | 494 |
+
 ## Features
 
-- 26 subjects, 247 lessons, 684 quiz questions, 247 coding exercises and 494 interview prompts
-- Beginner, intermediate and advanced learning roadmaps
-- Tutorials with syntax, explanations, code examples, syntax highlighting and copy-code support
-- Timed quizzes, automatic submission, custom quizzes, question navigation and marking for review
-- Score history, reattempts, mistake revision and progress tracking
-- Flashcards, cheat sheets, daily challenges, streaks, bookmarks and personal notes
-- Mock placement assessments and self-assessed technical interviews
-- Achievements, printable completion certificates, search and dark mode
-- Responsive design for desktop and mobile
+### Interactive quizzes
+
+- Beginner, intermediate and advanced assessments with customizable question selection
+- Timed quizzes, automatic submission, question navigation and marking for review
+- Multiple-choice, true/false, short-answer, multiple-select and ordering questions
+- Detailed scores, attempt history, reattempts and mistake revision
+
+### Programming learning and practice
+
+- Structured tutorials with explanations, syntax and worked examples
+- Coding exercises with expected-answer checking and feedback
+- Syntax highlighting, copy-code support, learning roadmaps and continue learning
+- Flashcards, cheat sheets, bookmarks, personal notes and search
+
+### Progress and additional learning tools
+
+- Personal progress tracking, daily challenges, streaks and achievements
+- Printable completion certificates
+- Technical interview questions, self-assessed mock interviews and placement practice
+- Responsive design for desktop and mobile, with light and dark modes
 
 ## Subjects
 
@@ -34,7 +55,7 @@ Proglynt is a responsive programming learning and placement preparation platform
 | Computer science | DSA, Operating Systems, Computer Networks |
 | AI and data | Artificial Intelligence, Machine Learning |
 | Developer tools | Git & GitHub, Linux |
-| Placement | Quantitative Aptitude, Logical Reasoning |
+| Aptitude and reasoning | Quantitative Aptitude, Logical Reasoning |
 
 ## Technology stack
 
@@ -62,7 +83,12 @@ The application is frontend-only and does not depend on a backend, database serv
 
 ### Run locally
 
-Clone this repository using the URL shown on its GitHub Code button, or download its source files.
+Clone this repository or download its source files.
+
+```bash
+git clone https://github.com/Manogyna-8/proglynt.git
+cd proglynt
+```
 
 Open the project folder in a terminal and run:
 
@@ -136,7 +162,7 @@ Learning progress, quiz attempts, notes and preferences are saved in the browser
 
 Coding exercises check expected answers; they do not execute arbitrary source code. Mock interviews are self-assessed, and completion certificates are personal learning records rather than accredited qualifications.
 
-The curriculum is intended as a practical starting point for self-study and placement preparation.
+The curriculum is intended as a practical starting point for self-study, programming practice and knowledge assessment.
 
 ---
 
