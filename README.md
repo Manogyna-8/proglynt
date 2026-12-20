@@ -8,6 +8,10 @@ Your journey to programming mastery.
 
 Proglynt is a responsive programming learning and placement preparation platform built with React. It brings tutorials, coding exercises, quizzes, interview preparation and personal learning progress together in one place.
 
+## Live Demo
+
+[Visit Proglynt](https://manogyna-8.github.io/proglynt/)
+
 ## Features
 
 - 26 subjects, 247 lessons, 684 quiz questions, 247 coding exercises and 494 interview prompts
